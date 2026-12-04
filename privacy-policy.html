@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Desktop Cat Pet</title>
+<meta name="description" content="Privacy policy for Desktop Cat Pet, a local-only Windows desktop companion. No data collected, no telemetry, nothing uploaded.">
+<meta name="robots" content="index,follow">
+<style>
+  :root{--fg:#1f2430;--muted:#5d6472;--line:#e3e6ec;--accent:#3a6ea5;--bg:#f7f8fa;--card:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  .top{background:var(--card);border-bottom:1px solid var(--line)}
+  .top-inner{display:flex;align-items:center;justify-content:space-between;min-height:66px;gap:16px;flex-wrap:wrap}
+  .brand{font-weight:650;letter-spacing:.2px}
+  .brand span{font-weight:400;color:var(--muted);margin-left:8px;font-size:14px}
+  .switch{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+  .switch button{border:0;background:var(--card);padding:7px 15px;font:inherit;font-size:14px;cursor:pointer;color:var(--muted)}
+  .switch button+button{border-left:1px solid var(--line)}
+  .switch button.on{background:var(--accent);color:#fff}
+  .switch button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  main{background:var(--card);border:1px solid var(--line);border-top:0;border-radius:0 0 12px 12px;padding:32px 36px 56px}
+  h1{font-size:28px;line-height:1.35;margin:0 0 6px}
+  .meta{color:var(--muted);font-size:14px;margin:0 0 24px}
+  .lead{background:#eef4fb;border-left:4px solid var(--accent);border-radius:8px;padding:16px 18px;margin:0 0 12px}
+  .lead strong{display:block;margin-bottom:4px}
+  h2{font-size:18px;margin:34px 0 10px;padding-top:4px}
+  p{margin:0 0 12px}
+  ul{margin:0 0 14px;padding-left:22px}
+  li{margin:5px 0}
+  code{background:#f0f2f6;border-radius:4px;padding:1px 5px;font-size:.88em;word-break:break-word}
+  .note{color:var(--muted);font-size:14px}
+  footer{color:var(--muted);font-size:13px;padding:22px 24px 44px;text-align:center}
+  [hidden]{display:none!important}
+  @media(max-width:600px){main{padding:24px 20px 40px}h1{font-size:23px}}
+  @media print{body{background:#fff}.top,.switch{display:none}main{border:0;padding:0}footer{display:none}h2{break-after:avoid}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <div class="brand">Desktop Cat Pet <span>Privacy Policy</span></div>
+    <div class="switch" role="group" aria-label="Language">
+      <button type="button" data-lang="en" class="on" aria-pressed="true">English</button>
+      <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- English is the default: the policy is fully readable with JavaScript disabled. -->
+  <section id="en" class="lang" lang="en">
+    <h1>Privacy Policy for Desktop Cat Pet</h1>
+    <p class="meta">Product: Desktop Cat Pet / 小黑猫桌宠 (Windows desktop app) &nbsp;·&nbsp; Effective date: December 4, 2026 &nbsp;·&nbsp; Version 1.0</p>
+    <div class="lead">
+      <strong>Summary</strong>
+      This app does not collect, upload or share your personal information. Everything stays on your own PC. We operate no servers and cannot see anything you do in the app. The only feature that can use the network is the optional AI chat: nothing is sent until you press Send, and then it goes directly to the provider you chose yourself.
+    </div>
+
+    <h2>1. Scope</h2>
+    <p>This policy explains how Desktop Cat Pet ("the app") handles data. The app is provided by [your developer name] and is a purely local Windows desktop program. There is no account system, no backend service and no developer server.</p>
+
+    <h2>2. What we do not collect</h2>
+    <p>The app does not collect, store or transmit personal information. Specifically:</p>
+    <ul>
+      <li>No accounts, registration or sign-in; no user identifiers or device fingerprints are generated</li>
+      <li>No advertising, analytics, telemetry, crash reporting or third-party tracking components</li>
+      <li>No automatic update checks, heartbeat messages or usage statistics sent anywhere</li>
+      <li>No access to clipboard contents, window titles, files, contacts, location, camera or microphone data</li>
+      <li>No cookies, browser storage or network tracking technologies</li>
+    </ul>
+    <p>Windows desktop apps do not use the system privacy permission prompts, but the app has never requested or accessed any of the data categories above.</p>
+
+    <h2>3. Keyboard and mouse input (please read)</h2>
+    <p>To animate the cat in response to what you do, the app needs to observe input at the system level. This is its only sensitive capability:</p>
+    <ul>
+      <li>A low-level keyboard hook receives key presses, mouse clicks, scroll-wheel events and pointer movement</li>
+      <li>System APIs provide global key state, cursor coordinates and the timestamp of the last input</li>
+      <li>Key codes are converted to characters in memory to draw the bubbles above the cat's keyboard</li>
+    </ul>
+    <p>These events are processed in memory and used only to switch animations and draw bubbles. Keystroke contents are never written to disk, never logged, never cached, never uploaded, and never pass through our servers or anyone else's. They disappear when the process exits. This is not a keylogger: there is no key log, no timeline and no text buffer persisted anywhere.</p>
+    <p>Developer diagnostics are disabled by default. Even when manually enabled, the <code>debug.log</code> file in the app folder records only event types, input-channel sources and window coordinates — never key contents or text.</p>
+    <p>At any time you can switch the character bubbles to a dots-only privacy mode, or turn them off completely, from the tray menu. <code>Ctrl+Shift+F</code> hides the cat.</p>
+
+    <h2>4. Data stored on your device</h2>
+    <p>The app writes only the following plain-text JSON files under <code>%APPDATA%\desktop-cat-pet\</code>. They are not encrypted and are never uploaded:</p>
+    <ul>
+      <li><code>pet-config.json</code> — window size and position, opacity, always-on-top, bubble mode, sound, focus mode, selected coat, personality and persona text, AI provider endpoint, model name, and the API key you entered</li>
+      <li><code>stats.json</code> — first-launch time, launch count, usage time accumulated per calendar day (recorded every 30 seconds to compute "days together"), counters for head pats, chats and other interactions, and last-active time</li>
+      <li><code>memory.json</code> — up to the 40 most recent AI chat messages (what you sent and what you received); older entries are discarded automatically</li>
+      <li><code>debug.log</code> — only generated in diagnostics mode; see section 3</li>
+    </ul>
+    <p>On first run, if no local data exists yet, the app may import companion records and settings (including the API key and persona) from an older version of this app in <code>%APPDATA%\desktop-cat\</code>. That read happens entirely on your machine and is never uploaded.</p>
+    <p>Persona text, API keys and chat history are content you typed yourself and may include information you consider sensitive. Please avoid entering sensitive information on a shared computer.</p>
+
+    <h2>5. The only network traffic: optional AI chat</h2>
+    <p>Core features (animation, input response, character bubbles, companion tracking, settings) work entirely offline and generate no network traffic. The app connects only when both of the following are true: you have entered an API key and chosen a provider in Settings, and you press Send in the chat window.</p>
+    <p>The app then makes one OpenAI-compatible chat completions request to the endpoint you configured. The request carries your API key in the Authorization header and contains the selected model name, your current persona as the system prompt, up to the 12 most recent chat messages, and generation parameters. The reply is streamed back and shown in the chat window.</p>
+    <p>This is your explicit, affirmative opt-in consent to disclosing what you typed to a third party. We do not operate, relay or receive these requests and cannot see their contents.</p>
+    <p>Built-in provider presets include Zhipu GLM, SiliconFlow, DeepSeek, Alibaba Qwen and OpenAI, and you can enter a custom endpoint. If you choose a provider located outside your country, what you send will be transferred across borders to that provider and governed by its own privacy policy — please review it before use. We do not control and are not responsible for a third party's handling of your data.</p>
+    <p>With no API key configured, the app makes no network requests at all and can remain offline indefinitely.</p>
+
+    <h2>6. Who we share with</h2>
+    <p>We share data with no one: we have no server, receive no data, and do not sell, rent, or use data for advertising or profiling. The sole exception is the AI provider you selected in section 5, and only for the message you chose to send and its immediate context.</p>
+
+    <h2>7. Retention and deletion</h2>
+    <ul>
+      <li>Local data has no automatic expiry and remains until you delete it</li>
+      <li>Deleting the <code>%APPDATA%\desktop-cat-pet\</code> folder removes all settings, statistics and chat history at once; the app recreates default files on next launch</li>
+      <li>Uninstalling the app usually does <strong>not</strong> delete this folder automatically, so please remove it manually</li>
+      <li>Chat history is capped at 40 messages; the oldest entries are dropped first</li>
+      <li>To withdraw AI consent: clear the API key in Settings and the app will make no further network requests; delete <code>memory.json</code> to remove stored conversations</li>
+    </ul>
+
+    <h2>8. Permissions and system behaviour</h2>
+    <p>The app runs fully under a standard user account. Where local policy allows, the launcher may request Windows administrator rights once, so that the low-level input hook can also observe keystrokes from foreground programs running with high integrity (some chat clients), which lets the bubbles show real characters. Declining does not break any other feature; those particular programs simply fall back to dots. This elevation does not read files, the registry or system data and creates no network traffic.</p>
+
+    <h2>9. Children's privacy</h2>
+    <p>The app collects no personal information from anyone and does not knowingly collect personal information from children under 13. Content in the optional AI chat is typed by the user; we never receive it.</p>
+
+    <h2>10. Security</h2>
+    <p>Keeping all data on your device reduces exposure, but the local files are plain text and unencrypted: anyone who can sign in to your Windows account may be able to read them. Please manage your account and disk permissions accordingly. We are not responsible for the security practices of third-party AI providers.</p>
+
+    <h2>11. Your rights</h2>
+    <p>Because your data never leaves your device, you can view, edit, export or delete the JSON files above directly — no request to us and no waiting period. Where the GDPR or CCPA applies: for this app we do not act as a controller of your personal information, and we do not sell or share personal information for cross-context behavioural advertising. For assistance, see section 13.</p>
+
+    <h2>12. Changes</h2>
+    <p>If a future version changes how data is handled, we will update this policy, revise the effective date and update the Store submission information first.</p>
+
+    <h2>13. Contact</h2>
+    <p>Questions about this policy: [your support email].<br>Developer: [your developer name].</p>
+  </section>
+
+  <section id="zh" class="lang" lang="zh-CN" hidden>
+    <h1>小黑猫桌宠 隐私政策</h1>
+    <p class="meta">适用产品：小黑猫桌宠 / Desktop Cat Pet（Windows 桌面应用） &nbsp;·&nbsp; 生效日期：2026 年 12 月 4 日 &nbsp;·&nbsp; 版本 1.0</p>
+    <div class="lead">
+      <strong>摘要</strong>
+      本应用不收集、不上传、不共享你的个人信息。所有数据只保存在你自己的电脑上；我们没有服务器，也看不到你的任何内容。唯一可能联网的功能是可选的 AI 聊天：只有你主动点下发送，消息才会直接发给你自己选择的服务商。
+    </div>
+
+    <h2>一、适用范围</h2>
+    <p>本政策说明小黑猫桌宠（下称「本应用」）如何处理数据。本应用由 [你的开发者名称] 提供，是一个纯本地运行的 Windows 桌面程序，没有账号体系、后台服务或开发者服务器。</p>
+
+    <h2>二、我们不收集什么</h2>
+    <p>本应用不收集、不存储、不传输任何个人信息。具体而言：</p>
+    <ul>
+      <li>没有账号、注册或登录，不生成用户标识符或设备指纹</li>
+      <li>没有广告、数据分析、遥测、崩溃上报或任何第三方统计组件</li>
+      <li>不会自动检查更新、发送心跳或回传使用统计</li>
+      <li>不读取剪贴板、窗口标题、文件内容、通讯录、位置、相机或麦克风数据</li>
+      <li>不使用 Cookie、浏览器存储或任何网络追踪技术</li>
+    </ul>
+    <p>Windows 桌面应用不使用系统的隐私权限提示，但本应用从未请求或访问上述类别的数据。</p>
+
+    <h2>三、键盘与鼠标输入（请重点阅读）</h2>
+    <p>为了让小猫跟随你的操作做出动画，本应用需要在系统层面感知输入。这是它唯一的敏感能力：</p>
+    <ul>
+      <li>通过低级键盘钩子接收按键按下、鼠标点击、滚轮与移动事件</li>
+      <li>通过系统接口读取全局按键状态、光标坐标与最后一次输入时间</li>
+      <li>在内存中把按键转换为字符，用于绘制键盘上方的字符气泡</li>
+    </ul>
+    <p>这些事件只在进程内存中即时处理，用途限于切换动画和绘制气泡。按键内容不会写入磁盘、不会生成日志、不会被缓存、不会上传，也不经过我们或任何第三方的服务器；进程退出后即全部消失。这不是键盘记录器：没有按键记录、没有时间线、没有文本缓冲区落盘。</p>
+    <p>开发者诊断日志默认关闭。即便手动开启调试模式，写入应用目录 <code>debug.log</code> 的也只是事件类型、来源通道与窗口坐标，绝不包含按键内容或文本内容。</p>
+    <p>你可以随时在托盘菜单里把字符气泡切换为「只显示圆点」的隐私模式，或完全关闭气泡；按 <code>Ctrl+Shift+F</code> 可隐藏桌宠。</p>
+
+    <h2>四、保存在你电脑上的数据</h2>
+    <p>本应用只在 <code>%APPDATA%\desktop-cat-pet\</code> 目录下保存以下本地明文 JSON 文件，不加密、不上传：</p>
+    <ul>
+      <li><code>pet-config.json</code>：窗口尺寸与位置、透明度、置顶、气泡模式、音效、专注模式、所选花色、性格与人设文本、AI 服务商地址、模型名，以及你自行填写的 API Key</li>
+      <li><code>stats.json</code>：首次启动时间、启动次数、按日期累计的使用时长（每 30 秒记录一次，用于计算陪伴天数）、摸头与聊天等互动计数、最后活跃时间</li>
+      <li><code>memory.json</code>：最近最多 40 条 AI 对话历史（你发送的消息与收到的回复），超出 40 条时自动丢弃最旧的</li>
+      <li><code>debug.log</code>：仅在调试模式下生成，见第三节</li>
+    </ul>
+    <p>首次运行且本机尚无数据时，本应用会尝试从同机旧版本的 <code>%APPDATA%\desktop-cat\</code> 目录导入陪伴记录与设置（含 API Key 与人设）。该读取完全在本机完成，不会上传。</p>
+    <p>人设文本、API Key 与聊天历史由你自己输入，可能包含你视为敏感的信息。请勿在共用电脑上填写敏感信息。</p>
+
+    <h2>五、唯一的网络通信：可选的 AI 聊天</h2>
+    <p>核心功能（动画、输入响应、字符气泡、陪伴记录、设置）完全离线，不产生任何网络请求。只有同时满足以下两个条件时才会联网：一是你在设置中主动填写 API Key 并选择服务商；二是你在对话窗口主动点击发送。</p>
+    <p>此时本应用会向你设置的接口地址发起一次 OpenAI 兼容的对话请求，请求头包含你的 API Key，请求体包含所选模型名、当前人设（作为系统提示）、最近最多 12 条对话内容以及生成参数；回复以流式返回并显示在对话窗中。</p>
+    <p>这构成你对「向第三方披露所输入内容」的明确、主动同意。我们不运营、不中转、不接收这些请求，也无法看到其内容。</p>
+    <p>可选服务商默认包括智谱 GLM、硅基流动、DeepSeek、阿里通义与 OpenAI，也支持自定义接口地址。若你选择境外服务商，你发送的内容会跨境传输至该服务商所在地，并受其自身隐私政策约束，请在使用前查阅。我们不控制、也不对第三方的数据处理负责。</p>
+    <p>不填写 API Key，本应用不会发起任何网络请求，可以永久离线使用。</p>
+
+    <h2>六、与谁共享数据</h2>
+    <p>我们不与任何方共享数据：没有服务器、不接收数据，不出售、不出租，也不用于广告或用户画像。唯一例外是第五节中你主动选择的 AI 服务商，且仅限你主动发送的那一条消息及其上下文。</p>
+
+    <h2>七、数据保留与删除</h2>
+    <ul>
+      <li>本地数据没有自动过期时间，会一直保留，直到你删除它们</li>
+      <li>删除 <code>%APPDATA%\desktop-cat-pet\</code> 目录即可一次性清除全部设置、统计与聊天历史；下次启动会重建默认配置</li>
+      <li>卸载程序通常<strong>不会</strong>自动删除该目录，请手动删除</li>
+      <li>聊天历史上限 40 条，超出时最旧记录自动丢弃</li>
+      <li>撤回 AI 同意：在设置中清空 API Key，本应用即不再发起任何网络请求；再删除 <code>memory.json</code> 可清除已存对话</li>
+    </ul>
+
+    <h2>八、权限与系统行为</h2>
+    <p>本应用可在普通用户权限下完整运行。在本机策略允许时，启动脚本可能请求一次 Windows 管理员权限，目的是让低级输入钩子也能感知同样以高完整性运行的前台程序（例如某些聊天客户端）的按键，从而在气泡里显示真实字符；拒绝该请求不影响其余功能，只是这类程序会退化为圆点显示。该提权不读取文件、注册表或系统数据，也不产生网络行为。</p>
+
+    <h2>九、儿童隐私</h2>
+    <p>本应用不收集任何人的个人信息，也不会有意收集 13 岁以下儿童的个人信息。可选的 AI 聊天由使用者自行输入内容，我们不接收这些内容。</p>
+
+    <h2>十、安全</h2>
+    <p>所有数据仅存本机，降低了外泄风险；但本地文件为明文且未加密，任何能登录你 Windows 账户的人都可能读到。请自行管理账户与磁盘权限。我们对第三方 AI 服务商的安全措施不承担责任。</p>
+
+    <h2>十一、你的权利</h2>
+    <p>因为数据从未离开你的设备，你可以直接查看、修改、导出或删除上述 JSON 文件，无需联系我们，也无需等待。若适用 GDPR 或 CCPA：我们就本应用而言不作为数据控制者处理你的个人信息，也不出售或共享个人信息用于跨情境行为广告。如需协助，见第十三节。</p>
+
+    <h2>十二、政策变更</h2>
+    <p>若未来版本改变数据处理方式，我们会先更新本政策、更新生效日期，并同步更新应用商店提交信息。</p>
+
+    <h2>十三、联系我们</h2>
+    <p>如对本政策有疑问，请发送邮件至 [你的支持邮箱]。<br>开发者：[你的开发者名称]。</p>
+  </section>
+
+</main>
+
+<footer>Desktop Cat Pet · Privacy Policy · Effective December 4, 2026 · No external scripts, fonts or trackers on this page.</footer>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.switch button');
+    var sections = { en: document.getElementById('en'), zh: document.getElementById('zh') };
+    function setLang(lang) {
+      sections.en.hidden = lang !== 'en';
+      sections.zh.hidden = lang !== 'zh';
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+      document.title = (lang === 'zh' ? '隐私政策 - 小黑猫桌宠' : 'Privacy Policy - Desktop Cat Pet');
+      buttons.forEach(function (b) {
+        var on = b.getAttribute('data-lang') === lang;
+        b.classList.toggle('on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); });
+    });
+  })();
+</script>
+</body>
+</html>
